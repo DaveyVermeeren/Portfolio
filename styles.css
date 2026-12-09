@@ -59,3 +59,84 @@ h3 {
 	text-align: left;
 	font-size: 48px;
 }
+
+.header {
+	position: fixed;
+	top: 0;
+	width: 100%;
+	height: 80px;
+	background: #9D9D9D;
+	border-bottom: 2px solid #FFFFFF;
+	z-index: 990;
+}
+
+.headerButtonArea {
+	width: 300px;
+	height: 40px;
+	margin: auto;
+	margin-right: 50px;
+}
+
+a.headerButton {
+	display: block;
+	width: 126px;
+	height: 40px;
+	margin: auto;
+	padding-top: 10px;
+	text-align: center;
+	text-decoration:none;
+	font-family: "Montserrat", sans-serif;
+	font-size: 16px;
+}
+
+a.headerButton.notSelected {
+	color: #991200;
+}
+
+a.headerButton.notSelected:hover {
+	color: #aa2500;
+}
+
+a.headerButton.Selected {
+	color: #aa2500;
+}
+
+.leftSide {
+	margin: auto; 
+	margin-left: 0px;
+}
+
+.rightSide {
+	margin: auto; 
+	margin-right: 0px;
+}
+
+.dropdown {
+    position: relative;
+}
+
+.dropdown-content {
+	margin-top: -10px;
+	display: none;
+	position: absolute;
+	background-color: #3C3C3C;
+ 	border: 2px solid #FFFFFF;
+ 	border-radius: 10px;
+}
+
+.dropdown-content a { 	
+	font-family: "Montserrat", sans-serif;
+	font-size: 14px;
+	line-height: 40px;
+	color: #991200;
+	text-decoration:none;
+	padding: 0px 10px;
+}
+
+.dropdown-content a:hover { 	
+	color: #aa2500;
+}
+
+.dropdown:hover .dropdown-content {
+	display: block;
+}
