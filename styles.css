@@ -44,6 +44,12 @@ h3 {
     line-height: 1.2
 }
 
+iframe {
+	aspect-ratio: 16/9;
+	height: auto;
+	width: 100%;
+}
+
 .maxPageWidth {
 	margin: auto;
 	width: 1000px;
@@ -119,7 +125,7 @@ a.headerButton.Selected {
 	margin-top: -10px;
 	display: none;
 	position: absolute;
-	background-color: #3C3C3C;
+	background-color: #9D9D9D;
  	border: 2px solid #FFFFFF;
  	border-radius: 10px;
 }
