@@ -66,6 +66,31 @@ iframe {
 	font-size: 48px;
 }
 
+.bigTitle {
+	font-size: 60px;
+}
+
+.mediumTitle {
+	font-size: 40px;
+}
+
+.smallTitle {
+	font-size: 20px;
+	margin-top: 0px;
+}
+
+.aboutMeBigText {
+    font-weight: bold;
+	font-size: 60px;
+	color: #FFFFFF;
+}
+
+.aboutMeMediumText {
+	text-align: left;
+	font-size: 28px;
+	color: #FFFFFF;
+}
+
 .header {
 	position: fixed;
 	top: 0;
@@ -145,4 +170,11 @@ a.headerButton.Selected {
 
 .dropdown:hover .dropdown-content {
 	display: block;
+}
+
+.imageBorder {
+	border-color: #FFFFFF;
+	border-style: solid;
+	border-width:2px 2px 2px 2px;
+	overflow: hidden;
 }
