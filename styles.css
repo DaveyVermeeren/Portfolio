@@ -67,6 +67,60 @@ iframe {
 	grid-template-columns: 1fr 1fr;
 }
 
+.thirdWidthContainer {
+	display: grid;
+	grid-template-columns: 1fr 1fr 1fr;
+}
+
+.homeProject {
+	margin-bottom: 20px;
+}
+
+.homeProjectIcon {
+	display: block;
+	position: relative;
+	margin: auto;
+	border-color: #FFFFFF;
+	border-style: solid;
+	border-width:2px 2px 2px 2px;
+	height: 300px;
+	width: 300px;
+}
+
+.homeProjectDescription {
+	width: 330px;
+	margin: auto;
+}
+
+.homeProjectDescriptionSub {
+	height: 63px;
+	display: flex;
+	flex-direction: column;
+	justify-content: flex-end;
+}
+
+a.homepageButton {
+	background-color: #991200;
+ 	color: #FFFFFF;
+	font-family: "Montserrat", sans-serif;
+    font-weight: bold;
+ 	font-size: 14px;
+	text-align: center;
+ 	padding: 2px 0px;
+ 	border: 2px solid #991200;
+ 	border-radius: 29px;
+ 	cursor: pointer;
+	margin: auto;
+	margin-top: 20px;
+	display: block;
+	width: 130px;
+	text-decoration:none;
+}
+
+a.homepageButton:hover {
+	background-color: #3c3c3c;
+}
+
 .name {
     color: #991200;
 	text-align: left;
@@ -78,13 +132,25 @@ iframe {
 	font-size: 60px;
 }
 
+.bigTitle.centerText {
+	text-align: center;
+}
+
 .mediumTitle {
 	font-size: 40px;
+}
+
+.mediumTitle.centerText {
+	text-align: center;
 }
 
 .smallTitle {
 	font-size: 20px;
 	margin-top: 0px;
+}
+
+.smallTitle.centerText {
+	text-align: center;
 }
 
 .aboutMeBigText {
@@ -185,4 +251,28 @@ a.headerButton.Selected {
 	border-style: solid;
 	border-width:2px 2px 2px 2px;
 	overflow: hidden;
+}
+
+details {
+	font-family: "Montserrat", sans-serif;
+	color: #FFFFFF;
+	border: 2px solid #991200;
+	border-radius: 4px;
+	padding: 0.5em 0.5em 0;
+	background-color: #3c3c3c;
+}
+
+details:open {
+	border-color: #FFFFFF;
+}
+
+details > summary {
+	font-family: "Montserrat", sans-serif;
+	margin: -0.5em -0.5em 0;
+	padding: 0.5em;
+	background-color: #991200;
+}
+
+details:open > summary {
+	background-color: #3c3c3c;
 }
