@@ -121,6 +121,28 @@ a.homepageButton:hover {
 	background-color: #3c3c3c;
 }
 
+a.playButton {
+	background-color: #991200;
+ 	color: #FFFFFF;
+	font-family: "Montserrat", sans-serif;
+    font-weight: bold;
+ 	font-size: 32px;
+	text-align: center;
+ 	padding: 2px 0px;
+ 	border: 2px solid #991200;
+ 	border-radius: 29px;
+ 	cursor: pointer;
+	margin: auto;
+	margin-top: -20px;
+	display: block;
+	width: 210px;
+	text-decoration:none;
+}
+
+a.playButton:hover {
+	background-color: #3c3c3c;
+}
+
 .name {
     color: #991200;
 	text-align: left;
