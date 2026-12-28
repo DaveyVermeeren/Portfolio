@@ -351,3 +351,7 @@ details:open > summary {
 .largePageImage {
 	max-width: 1000px;
 }
+
+.centerImage {
+	text-align: center;
+}
