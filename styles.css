@@ -342,3 +342,12 @@ details > summary {
 details:open > summary {
 	background-color: #3c3c3c;
 }
+
+.redHighlight {
+	color:#aa2500;
+	text-decoration: none;
+}
+
+.largePageImage {
+	max-width: 1000px;
+}
