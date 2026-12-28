@@ -33,7 +33,178 @@
         </div>
         <!--MAIN PAGE SECTION-->
         <div class="maxPageWidth">
-            <!--TO BE FILLED OUT-->
+            <div style="text-align: center; margin-top: 80px;">
+                <img src="../Media/DetectiveGame/CrazyWall.png">
+                <h1 class="smallTitle centerText">Shelved - 3 Members - Gameplay Programmer - Unreal Engine 5</h1>
+            </div>
+            <div style="position: relative;">
+                <h1 class="bigTitle centerText">Detective Game</h1>
+                <p>The Detective Game was a project I worked on as a <span class=redHighlight>Gameplay Programmer</span> where the focus was on an evidence board or crazy wall as the main
+                    gameplay loop the player focuses on. Through the board the player would be free to deduce and solve mysteries based on presented evidence
+                    and with it experience the overall narrative through minimal handholding.
+                </p><br>
+                <h1 class="smallTitle">Project Info</h1>
+                <div class="thirdWidthContainer">
+                    <div>
+                        <p>Self-employed project</p>
+                        <p>Role: <span class=redHighlight>Gameplay Programmer</span></p>
+                        <p>Team: 3 People</p>
+                        <p>Time: 11 months, 7 Mar 2024 - 1 Feb 2025</p>
+                        <p>Engine: <span class=redHighlight>Unreal Engine 5</span></p>
+                    </div>
+                    <div>
+                        <p>Team Composition:</p>
+                        <p>- 1 Programmer</p>
+                        <p>- 1 Artist</p>
+                        <p>- 1 Designer</p>
+                    </div>
+                </div>
+                <h1 class="mediumTitle centerText">My Contributions</h1>
+                <p>
+                    I was the sole programmer during my time one the project, as such I was responsible for both creating all the relevant gameplay systems
+                    as well as providing technical support to the rest of the team with tools such as <span class=redHighlight>Github and Git LFS</span>.
+                </p>
+                <br>
+                <p>The gameplay systems I created for this project, in both <span class="redHighlight">C++ and Blueprints</span> were:</p>
+                <p>- Connection system</p>
+                <p>- Group checking system</p>
+                <p>- String calculation system</p>
+                <p>- Saving & Loading system</p>
+                <p>- Output log warning functionality</p>
+                <div>
+                    <h1 class="mediumTitle centerText">Connection System</h1>
+                    <p>The connection system is the main system to handle and store the connections between pieces of evidence on the board.</p>
+                    <p>The system works as follows, when a connection is created between Evidence A and Evidence B, each identified by a unique ID, it checks
+                        if the connections already exists first. 
+                    </p>
+                    <p>
+                        The player is able to create a connection A-B and B-A, so it checks if either exists.
+                        If not, then the connection, the evidence actors and their IDs are stored in an array tracking all evidence.
+                    </p>
+                    <p>If a connection is to be removed, the array is checked for the existing conenction, whether A-B or B-A, and removed from it.</p>
+                </div>
+                <div>
+                    <h1 class="mediumTitle centerText">Group Checking</h1>
+                    <p>
+                        In order for the game to know when a player has solved a mystery of the game it was decided to divide potential connections 
+                        into three categories:
+                    </p>
+                    <p>- Necessary</p>
+                    <p>- Allowed</p>
+                    <p>- Forbidden</p>
+                    <p>These categories would help the group system in identifying when the player made a correct deduction, while minimizing the possibility
+                        of it having been done through sheer chance, such as connecting all eivdence pieces together at once.
+                    </p>
+                    <br>
+                    <p>
+                        The Group Checking system checks a "group", a question in the game that needs to be answered, which consists of an array listing all
+                        connections that are <b>necessary</b> to solve the question as well as all connections that are <b>forbidden</b> to prevent brute forcing
+                        or prevent the player from making the absolute worst mistakes.
+                    </p>
+                    <p>
+                        Every time a group is checked, it goes through the list of existing connections to first see if any of its forbidden connections exists,
+                        if they do a hint indicating it is wrong can be given to the player. If not, they will proceed to see if all the necessary connections exist
+                        and if they do the group will be marked as solved.
+                    </p>
+                    <p>Connections that are considered as neither necessary or forbidden are categorized as <b>allowed</b> connections, but these have no further impact on gameplay.</p>
+                    <br>
+                    <p>The system also keeps track on the status of each group, and once all are marked as solved the game has been won</p>
+                    <br>
+                    <div style="text-align: center;">
+                        <img class="largePageImage" src="../Media/DetectiveGame/Group Functionality Example.png">
+                    </div>
+                    <p>The image above gives an example of the Group Checking system in action.</p>
+                    <p>Group A and B have a connection inside the border, these connections are the <b>necessary</b> connections of each group</p>
+                    <p>
+                        Both groups also have a connection going outside the border, but they see said connection differently. The connection from going out form
+                        group A is in the array of forbidden connections, so group A would now be unsolved, whereas the connection with group B is not in any array,
+                        it's ignored and group B would be solved here.
+                    </p>
+                    <p>
+                        As such, the game in this scenario would only be won once the forbidden connection with group A is removed and both groups are marked as sovled.
+                    </p>
+                </div>
+                <div>
+                    <h1 class="mediumTitle centerText">Message Log Warning</h1>
+                    <div style="text-align: center;">
+                        <img class="largePageImage" src="../Media/CodeSnippets/MessageLog function.png">
+                    </div>
+                    <p>
+                        To help with debugging and ensuring that necessary information was provided to the actors that needed it, a function was created
+                        that could be easily called in a blueprint to display the input text in the message log of Unreal Engine.
+                    </p>
+                    <p>
+                        The image above shows the simple code for this in C++ in a function that is exposed to blueprints, as the direct functionality is
+                        restricted to C++ only. This was initially only implemented in the game mode, <b>later this functionalit ywas transfered to a 
+                        Blueprint Function Library</b>
+                    </p>
+                    <br>
+                    <p>
+                        One of the ways this functionality was used was in ensuring that all pieces of evidence had a unique ID, anytime the game was launched
+                        in engine, so development only, it would check all evidence pieces in the world and their IDs to ensure no duplicates were in place.
+                        If there were any duplicates, this function would be called with a message on which actor was a duplicate, and show it in the message log
+                    </p>
+                </div>
+                <div>
+                    <h1 class="mediumTitle centerText">String Calculation</h1>
+                    <p>
+                        In this project we wanted the environment to have depth to it, as suh we decided on the board, evidence and strings to be 3D models.
+                        With the player's ability to both connect string to pieces of evidence, and move that evidence on the board functionality to in- and decrease
+                        the length of the string was necessary.
+                    </p>
+                    <br>
+                    <div style="text-align: center;">
+                        <img class="largePageImage" src="../Media/CodeSnippets/String point calculation.png">
+                    </div>
+                    <p>The image above shows part of the code used to calculate the points that will make up the shape of the string.</p>
+                    <p>We start out emptying the array of points, and getting the direction we're working with based on world location</p>
+                    <p>The following variables are exposed to designers and have influence on the calculations and subsequent shape of the string:</p>
+                    <p>- SectionAmount, integer, determines in how many parts the distance between A and B is divided.</p>
+                    <p>- SectionLength, float, determines how long each section should be and can influence the smoothness of the string.</p>
+                    <p>- StringCurve, float curve, determines the overall shape of the string and helps to make it look like gravity is affecting the string.</p>
+                    <p>- CurveStrength, float, determines how strong the effect of the StringCurve's values are on the string.</p>
+                    <br>
+                    <p>
+                        Every section then uses this information to calulate a point along the string, going from the starting location into the direction of the target
+                        section by section, modifying it slightly to make sure it is going towards the target position.
+                    </p>
+                    <p>
+                        Once the point on a straight line to the target is calculated, its vertical position is plotted according to the StringCurve and CurveStrength
+                        to have an offset that is then added to the point to make the string curve and seem like gravity affects it.
+                    </p>
+                    <p>
+                        Through these calculations we get an array of points, which are then plotted along a spline creating the result down below.
+                    </p>
+                    <br>
+                    <div style="text-align: center;">
+                        <img class="largePageImage" src="../Media/DetectiveGame/String Spline.png">
+                    </div>
+                </div>
+                <div>
+                    <h1 class="mediumTitle centerText">String Mesh - Instanced Static Meshes</h1>
+                    <p>
+                        After calculating the points of the spline, we proceed by applying a mesh to these points. As the string could be as small as one but
+                        as big as thousands of meshes, we make use of <span class="redHighlight">Instanced Static Meshes</span> to prevent the need of
+                        loading and unloading meshes, requiring only one mesh to be loaded per string.
+                    </p>
+                    <br>
+                    <div style="text-align: center;">
+                        <img class="largePageImage" src="../Media/CodeSnippets/String Instanced Mesh.png">
+                    </div>
+                    <p>The code shown above is responsible for creating said instanced static meshes.</p>
+                    <p>
+                        First we calculate how many meshes in total need to be created based on the length of the spline and the sections they're divided in.
+                        Then we get the provided mesh's size for future scale calculation, before looping over each point on the spline that we calculated before.
+                        Based on the information from the spline, we calculate the transform for each static mesh instance, detemrining rotation, position and scale,
+                        before passing this information on to the ISM component, adding a new instance of the mesh.
+                    </p>
+                    <p>From there we get the following result of instanced meshes plotted along the previously calculated spline.</p>
+                    <br>
+                    <div style="text-align: center;">
+                        <img class="largePageImage" src="../Media/DetectiveGame/String Actor.png">
+                    </div>
+                </div>
+            </div>
         </div>
         <!--FOOTER SECTION-->
         <div class="footer">
