@@ -377,3 +377,7 @@ details:open > summary {
 .centerImage {
 	text-align: center;
 }
+
+.projectContent {
+	position: relative;
+}
