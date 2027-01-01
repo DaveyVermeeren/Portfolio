@@ -75,6 +75,84 @@
                 <p>- Token System</p>
                 <p>- Base & Grunt Enemy</p>
                 <p>- Tank Enemy & The Crusher</p>
+                <div>
+                    <h1 class="mediumTitle centerText">Information System</h1>
+                    <p>
+                        The Information System is what serves as the "brains" part of the AI functionality in the game, with its sole purpose being to gather
+                        all information related to the enemies such as their location and (combat) state, and storing it so the other system, the Token system
+                        could reference this information for their functionality. All of this system was created in <span class="redHighlight">Unreal C++</span>.
+                    </p>
+                </div>
+                <div>
+                    <h1 class="mediumTitle centerText">Token System</h1>
+                    <p>
+                        The Token System was meant to serve as the bridge between the Information System and the Enemies themselves. The tokens were mainly
+                        related to combat, where an enemy would need to request a token from the system in order to perform a certain action, giving designers
+                        a lot of control on how enemies would function in groups.
+                    </p>
+                    <p>
+                        The Token System would make use of the Information System in order to check the various conditions for the requested tokens were met.
+                        The general tokens the system would give out were the Melee, Ranged and No Token, Melee if there was space to attack the player up close,
+                        Ranged if there was no space but still room to attack the player from a distance, and No Token if we wanted the enemies to idle around.
+                    </p>
+                    <p>The Token System was also mainly developed in <span class="redHighlight">Unreal C++</span>.</p>
+                </div>
+                <div>
+                    <h1 class="mediumTitle centerText">Base & Grunt Enemy</h1>
+                    <p>
+                        The Base Enemy was created by me to lay the foundational functionality that all enemies regardless of type would share and inherit from.
+                        The Grunt enemy on the other hand was created in collaboration with another programmer using the functionality I made for the Tank enemy
+                        as a basis for the functionality of the Grunt, and a lot of the testing and bugfixing for the Grunt enemy would fall on me to handle.
+                    </p>
+                    <p>
+                        The Infromation and Token systems were largely tested on groups of the grunt enemies, as there was a desire for a type of group behavior
+                        between the various grunt enemies we decided to make use of the token system to accomplish this. Below is a demonstration of the system when
+                        it was in development.
+                    </p>
+                    <br>
+                    <div class="centerImage">
+                        <img class="largePageImage" src="../Media/ARD/Grunt Group Functionality.gif">
+                    </div>
+                    <p>
+                        As result, when in close proximity to each other, half of the Grunt enemies would receive a melee attack token regardless of their positioning
+                        this would allow grunt enemies to attack the player from behind, when normally enemies would only attack when in the rough view of the player.
+                        This gave a feeling that there was more coordination between the attacks of the enemies.
+                    </p>
+                    <p>Unfortunately this functionality became largely redundant due to future design decisions</p>
+                </div>
+                <div>
+                    <h1 class="mediumTitle centerText">Tank Enemy</h1>
+                    <div class="centerImage">
+                        <img class="largePageImage" src="../Media/ARD/Tank Enemy Hit and Miss.gif">
+                    </div>
+                    <p>
+                        The Tank Enemy was intended to be the main enemy the player would face in the game, which I was involved in developing from start to
+                        finish. Initially a prototype was created as a proof of concept, the systems created for this prototype were then reworked and expanded
+                        when the project entered Pre-Production and onwards as development continued.
+                    </p>
+                    <p>
+                        By the beginning of the Production phase the Tank enemy had all its functionality in place, however some issues started to occur in its
+                        functionality, caused by infrequent testing by the team in the variety of scenarios it was intended to function.
+                    </p>
+                    <p>
+                        Part of the challenge in making the Tank enemy was on the animations end, as I was not quite familiar with integrating them properly
+                        alongside the functionality of the AI, and so it was a learning process for me to work with them right here.
+                    </p>
+                </div>
+                <div>
+                    <h1 class="mediumTitle centerText">The Crusher</h1>
+                    <p>
+                        The Crusher was an addition after the succesful launch of the game, the Tank enemy that I had worked on did not end up satisfying
+                        the initial needs it was intended to be used for and was not included in the launch of the game. However with the remaining time
+                        the team had left on the project, and the success we saw, the team took the functionality I had made for the Tank Enemy and we
+                        repurposed it to become the final boss of the game dubbed "The Crusher", and with the addition of a few small boss mechanics we
+                        were able to finish the game off with a great Boss battle using what we had made before.
+                    </p>
+                    <br>
+                    <div class="centerImage">
+                        <img class="largePageImage" src="../Media/ARD/The Crusher.png">
+                    </div>
+                </div>
             </div>
         </div>
         <!--FOOTER SECTION-->
