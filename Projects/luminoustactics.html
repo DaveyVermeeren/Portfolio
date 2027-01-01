@@ -33,7 +33,78 @@
         </div>
         <!--MAIN PAGE SECTION-->
         <div class="maxPageWidth">
-            <!--TO BE FILLED OUT-->
+            <div class="centerImage" style="margin-top: 80px;">
+                <img class="largePageImage" src="../Media/Icons/Luminous Tactics Logo.png">
+                <h1 class="smallTitle centerText">Finished - 8 Weeks - 8 Members - Gameplay Programmer - Unreal Engine 4</h1>
+            </div>
+            <div class="projectContent">
+                <h1 class="bigTitle centerText">Luminous Tactics</h1>
+                <a href="https://buas.itch.io/luminous-tactics" class="playButton">Play Now!</a>
+                <br>
+                <p>
+                    Luminous Tactics was a project I worked on as a <span class="redHighlight">Gameplay Programmer</span>, it was a <span class="redHighlight">
+                    Turn-Based Strategy</span> and the first multi-disciplinary project I worked on.
+                </p>
+                <br>
+                <h1 class="smallTitle">Project Info</h1>
+                <div class="thirdWidthContainer">
+                    <div>
+                        <p>Student Project</p>
+                        <p>Role: <span class="redHighlight">Gameplay Programmer</span></p>
+                        <p>Team: 8 People</p>
+                        <p>Time: 8 Weeks, 6 May 2020 - 26 Jun 2020</p>
+                        <p>Engine: <span class="redHighlight">Unreal Engine 4</span></p>
+                    </div>
+                    <div>
+                        <p>Team Composition:</p>
+                        <p>- 2 Programmers</p>
+                        <p>- 3 Artists</p>
+                        <p>- 3 Designers</p>
+                    </div>
+                </div>
+                <h1 class="mediumTitle centerText">My Contributions</h1>
+                <p>
+                    I was one of only two gameplay programmers working on this project, with the intiial two weeks having been individual prototyping.
+                    This project was a massive learning curve for me with it being the first project I worked with Unreal Engine and with artists
+                    and designers, and having much more input to and from other programmers.
+                </p>
+                <p>The systems and functionality I was responsible for creating this project in <span class="redHighlight">Unreal Blueprints</span> is as follows:</p>
+                <p>- Turn-Based System</p>
+                <p>- Enemy Spawning System</p>
+                <p>- Camera Movement</p>
+                <div>
+                    <h1 class="mediumTitle centerText">Turn-Based System</h1>
+                    <p>
+                        The Turn-Based System for this project was central to the type of game were wanted to created. We settled on having a total of four phases during
+                        a single turn: Player Phase, Movement Phase, Attack Phase and Spawning Phase, following each other sequentially before starting over in the following
+                        turn. The player phase is the only one the player would have any control over, while the other three phases would automatically be handled by the system.
+                    </p>
+                </div>
+                <div>
+                    <h1 class="mediumTitle centerText">Enemy Spawning System</h1>
+                    <div class="centerImage">
+                        <img class="largePageImage" src="../Media/LuminousTactics/Turn System with Turn Spawning.gif">
+                    </div>
+                    <p>
+                        The Enemy Spawning system was a relatively simple system when in action, as shown above in an in development version, after the player,
+                        movement and attack phase have finished and while the turn is ending, a new enemy spawns in before the next turn's player phase.
+                        The spawners themselves had variables designers could edit to determine how many enemies and in how many waves they needed to be spawned,
+                        and the enemies would attach themselves to the grid when spawned. Spawners would also have their own health and be able to be destroyed by the player
+                    </p>
+                </div>
+                <div>
+                    <h1 class="mediumTitle centerText">Camera Movement</h1>
+                    <div class="centerImage">
+                        <img class="largePageImage" src="../Media/LuminousTactics/Luminous Tactics Camera Movement.gif">
+                    </div>
+                    <p>
+                        The Camera was placed at a specific distance and angle looking down to the grid the enemies would be on and the movement controls
+                        were easily implemented, but there was also a need to constrain the camera's movement area. Here I implemented functionality to
+                        take the size of the current grid and scale a bounding box to that size, so no matter what size or shape grid we had, it would scale
+                        to it and prevent the player from exiting bounds.
+                    </p>
+                </div>
+            </div>
         </div>
         <!--FOOTER SECTION-->
         <div class="footer">
